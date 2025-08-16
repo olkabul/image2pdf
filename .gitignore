@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+env/
+venv/
+
+# Avoid committing output PDFs
+*.pdf
+
+# Avoid committing raw images (safety + repo size)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.webp
